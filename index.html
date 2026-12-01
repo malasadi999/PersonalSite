@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mustafa Al Asadi | Software Engineer in Dallas, Texas</title>
+  <meta name="description" content="Mustafa Al Asadi is a software engineer and technology professional in Dallas, Texas, who designs, builds and publishes apps on Google Play.">
+  <meta name="author" content="Mustafa Al Asadi">
+  <meta name="theme-color" content="#E6E8E4">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mustafa Al Asadi | Software Engineer">
+  <meta property="og:description" content="Software engineer and technology professional in Dallas, Texas. Builder of LED Banner Maker and One Life Calendar Wallpaper.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mustafa Al Asadi",
+    "jobTitle": "Software Engineer",
+    "email": "mailto:malasadi277@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "California State University, Monterey Bay" },
+    "sameAs": ["https://www.linkedin.com/in/m-alasadi"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="wordmark" href="#top" aria-label="Mustafa Al Asadi, back to top">
+        <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
+        <span>Mustafa Al Asadi</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button--small" href="mailto:malasadi277@gmail.com">Email me</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <figure class="board">
+          <div class="board__frame">
+            <canvas class="board__canvas" id="hero-board"
+              role="img"
+              aria-label="A scrolling LED sign that reads: Mustafa Al Asadi, software engineer, Dallas, Texas."></canvas>
+          </div>
+          <figcaption class="board__caption">
+            This sign runs on the same dot&#8209;matrix idea as my LED Banner app. Run your cursor or finger across it.
+          </figcaption>
+        </figure>
+
+        <div class="hero__intro">
+          <h1 class="hero__title" id="hero-title">Mustafa Al&nbsp;Asadi</h1>
+          <div class="hero__aside">
+            <p class="hero__lead">
+              Software engineer and technology professional in Dallas, Texas. I take ideas from a rough sketch
+              to finished software that real people download, open and use every day.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="mailto:malasadi277@gmail.com">Email me</a>
+              <a class="text-link" href="#apps">See my apps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section help" aria-labelledby="help-title">
+      <div class="wrap">
+        <h2 class="section__title" id="help-title">How I can help</h2>
+        <ul class="help__list">
+          <li class="help__item">
+            <div class="help__head">
+              <span class="pictogram" data-glyph="phone" aria-hidden="true"></span>
+              <h3>Mobile apps</h3>
+            </div>
+            <p>I design, build and publish Android apps on my own. Two of them are live on Google Play right now, built with Kotlin and Jetpack Compose.</p>
+          </li>
+          <li class="help__item">
+            <div class="help__head">
+              <span class="pictogram" data-glyph="window" aria-hidden="true"></span>
+              <h3>Websites and tools</h3>
+            </div>
+            <p>Fast, clean websites and small custom tools that replace spreadsheets, manual steps and guesswork in the way a business runs.</p>
+          </li>
+          <li class="help__item">
+            <div class="help__head">
+              <span class="pictogram" data-glyph="talk" aria-hidden="true"></span>
+              <h3>Technology in plain English</h3>
+            </div>
+            <p>Years of untangling enterprise software for customers and helping train AI voice systems taught me to explain what a technology does, what it costs and whether you need it.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Published apps -->
+    <section class="section apps" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="section__title" id="apps-title">Published apps</h2>
+          <p class="section__intro">Designed, built and published by me under ZenLane Studio. Both are available on Google Play.</p>
+        </div>
+
+        <!-- LED Banner -->
+        <article class="app" aria-labelledby="app-led">
+          <div class="app__stage app__stage--led">
+            <div class="device device--landscape">
+              <div class="device__screen">
+                <canvas class="device__canvas" id="led-board" role="img" aria-label="Live preview of LED Banner Maker showing your message as a scrolling sign."></canvas>
+              </div>
+            </div>
+            <form class="playground" id="led-form" autocomplete="off">
+              <label class="playground__label" for="led-text">Type a message to try it</label>
+              <div class="playground__row">
+                <input class="playground__input" id="led-text" name="message" type="text" maxlength="40" value="Welcome to Dallas" spellcheck="false">
+                <fieldset class="swatches">
+                  <legend class="visually-hidden">Sign color</legend>
+                  <label class="swatch" style="--swatch:#FFB547"><input type="radio" name="color" value="#FFB547" checked><span class="visually-hidden">Amber</span></label>
+                  <label class="swatch" style="--swatch:#FF5D52"><input type="radio" name="color" value="#FF5D52"><span class="visually-hidden">Red</span></label>
+                  <label class="swatch" style="--swatch:#76F0B0"><input type="radio" name="color" value="#76F0B0"><span class="visually-hidden">Green</span></label>
+                  <label class="swatch" style="--swatch:#C8E8FF"><input type="radio" name="color" value="#C8E8FF"><span class="visually-hidden">Ice white</span></label>
+                </fieldset>
+              </div>
+            </form>
+          </div>
+
+          <div class="app__info">
+            <img class="app__icon" src="https://play-lh.googleusercontent.com/NhCFu29UXEhCGR5LBH8Ccqs5QzTkIIGwTSSe6z5meT01-nNbBHJ-49cSAtlM8d6WjVBKqicY8WdO47PIaZqGhg=w240-h480" alt="" width="64" height="64" loading="lazy" referrerpolicy="no-referrer">
+            <h3 class="app__name" id="app-led">LED Banner Maker</h3>
+            <p class="app__desc">Turns any phone into a scrolling LED sign. Pick a font, a color and a speed, then hold it up at a concert, an airport pickup or across a noisy room.</p>
+            <dl class="facts">
+              <div><dt>Platform</dt><dd>Android</dd></div>
+              <div><dt>Category</dt><dd>Tools</dd></div>
+              <div><dt>Built with</dt><dd>Kotlin and Jetpack Compose</dd></div>
+            </dl>
+            <a class="button button--ghost" href="https://play.google.com/store/apps/details?id=com.led.banner" target="_blank" rel="noopener">View on Google Play</a>
+          </div>
+        </article>
+
+        <!-- One Life Calendar -->
+        <article class="app app--flip" aria-labelledby="app-life">
+          <div class="app__stage app__stage--life">
+            <div class="device device--portrait">
+              <div class="device__screen device__screen--wallpaper">
+                <div class="lock">
+                  <p class="lock__time" id="lock-time">9:41</p>
+                  <p class="lock__date" id="lock-date">Monday, November 30</p>
+                </div>
+                <canvas class="calendar__canvas" id="life-canvas" role="img" aria-label="Live preview of One Life Calendar Wallpaper."></canvas>
+                <p class="calendar__stats" id="life-stats" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="playground playground--life">
+              <div class="segmented" role="group" aria-label="Calendar view">
+                <button type="button" class="segmented__btn" data-mode="year" aria-pressed="true">This year</button>
+                <button type="button" class="segmented__btn" data-mode="life" aria-pressed="false">A lifetime</button>
+              </div>
+              <div class="birth" id="birth-field" hidden>
+                <label class="playground__label" for="birth-year">Your birth year</label>
+                <input class="playground__input playground__input--short" id="birth-year" type="number" inputmode="numeric" min="1926" max="2026" value="1990">
+              </div>
+            </div>
+          </div>
+
+          <div class="app__info">
+            <img class="app__icon" src="https://play-lh.googleusercontent.com/Wk2m4tCmsNd7QW4i_NGdi0Cq52FJdPF51UwLk669xKahekTJZqtyj8JCa7Lj6xmIBaBvp7WA2Os6hd_-RCcz7GQ=w240-h480" alt="" width="64" height="64" loading="lazy" referrerpolicy="no-referrer">
+            <h3 class="app__name" id="app-life">One Life Calendar Wallpaper</h3>
+            <p class="app__desc">A live wallpaper that shows time as a grid of dots: the days of this year, the weeks of a lifetime or a countdown to a goal. One glance at the lock screen and you know exactly where you stand.</p>
+            <dl class="facts">
+              <div><dt>Platform</dt><dd>Android</dd></div>
+              <div><dt>Category</dt><dd>Personalization</dd></div>
+              <div><dt>Works on</dt><dd>Home and lock screen</dd></div>
+            </dl>
+            <a class="button button--ghost" href="https://play.google.com/store/apps/details?id=com.gridcount.livewallpaper" target="_blank" rel="noopener">View on Google Play</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <h2 class="section__title" id="edu-title">Education</h2>
+        <div class="degree">
+          <p class="degree__years"><time datetime="2015">2015</time>&ndash;<time datetime="2019">2019</time></p>
+          <div class="degree__body">
+            <h3 class="degree__school">California State University, Monterey&nbsp;Bay</h3>
+            <p class="degree__title">Bachelor of Science, Computer Science</p>
+            <p class="degree__place">Seaside, California</p>
+            <figure class="weeks">
+              <div class="weeks__grid" id="weeks-grid" aria-hidden="true"></div>
+              <figcaption class="weeks__caption">Four years, 208 weeks.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact -->
+  <footer class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 class="contact__title" id="contact-title">Let&rsquo;s talk.</h2>
+      <p class="contact__lead">Have a project, a problem or an idea you want to test? Send me an email. I read every message and reply personally.</p>
+      <div class="contact__email-row">
+        <a class="contact__email" href="mailto:malasadi277@gmail.com">malasadi277@gmail.com</a>
+        <button type="button" class="copy" id="copy-email" data-email="malasadi277@gmail.com">
+          <span class="copy__label">Copy email</span>
+        </button>
+      </div>
+      <div class="contact__meta">
+        <p>Based in Dallas, Texas, and happy to work remotely.</p>
+        <p><a href="https://www.linkedin.com/in/m-alasadi" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <div class="colophon">
+        <p>&copy; <span id="year">2026</span> Mustafa Al Asadi</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared symbol: dot-matrix M -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 32 32">
+      <rect width="32" height="32" rx="8" fill="currentColor"/>
+      <g fill="#E6E8E4">
+        <circle cx="7" cy="7" r="1.9"/><circle cx="25" cy="7" r="1.9"/>
+        <circle cx="7" cy="11.5" r="1.9"/><circle cx="11.5" cy="11.5" r="1.9"/><circle cx="20.5" cy="11.5" r="1.9"/><circle cx="25" cy="11.5" r="1.9"/>
+        <circle cx="7" cy="16" r="1.9"/><circle cx="25" cy="16" r="1.9"/>
+        <circle cx="7" cy="20.5" r="1.9"/><circle cx="25" cy="20.5" r="1.9"/>
+        <circle cx="7" cy="25" r="1.9"/><circle cx="25" cy="25" r="1.9"/>
+      </g>
+      <circle cx="16" cy="16" r="1.9" fill="#FFB547"/>
+    </symbol>
+  </svg>
+
+  <script src="assets/js/matrix.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
