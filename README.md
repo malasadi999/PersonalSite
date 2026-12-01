@@ -1,4 +1,4 @@
-# Mustafa Al Asadi, personal site
+# Mustafa Alasadi, personal site
 
 A static site with no build step: plain HTML, CSS and JavaScript, ready for GitHub Pages.
 
